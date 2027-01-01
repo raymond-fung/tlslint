@@ -1,0 +1,36 @@
+{
+  "name": "tlslint",
+  "version": "0.1.0",
+  "description": "Passive CLI for TLS certificates, DNS posture (SPF/DMARC/CAA), security headers, and hybrid PQC (X25519MLKEM768) readiness",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tlslint": "./bin/tlslint.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "tls",
+    "ssl",
+    "dns",
+    "dmarc",
+    "spf",
+    "security-headers",
+    "post-quantum",
+    "pqc",
+    "x25519mlkem768",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raymond-fung/tlslint.git"
+  },
+  "homepage": "https://tlslint.com"
+}
